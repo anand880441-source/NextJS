@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { Product } from "@/types/products";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 
 type ProductOverViewProps = {
   product: Product;
@@ -21,10 +22,14 @@ export default function ProductOverView({
   return (
     <div className="rounded-xl border p-4 shadow-sm">
         <button onClick={handleBackToProducts} >Back to Products</button>
-      <img
+
+      <Image
         src={product.image}
         alt={product.name}
-        className="h-130 w-full rounded-lg object-cover"
+        width={800}
+        height={600}
+        loading="eager"
+        className="h-96 w-full rounded-lg object-cover"
       />
 
       <h2 className="mt-3 text-xl font-bold">

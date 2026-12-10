@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import type { Product } from "@/types/products";
+import Image from "next/image";
 
 type ProductCardProps = {
   product: Product;
@@ -11,9 +12,12 @@ export default function ProductCard({
 }: ProductCardProps) {
   return (
     <div className="rounded-xl border p-4 shadow-sm">
-      <img
+      <Image
         src={product.image}
         alt={product.name}
+        width={400}
+        height={300}
+        loading="eager"
         className="h-48 w-full rounded-lg object-cover"
       />
 
