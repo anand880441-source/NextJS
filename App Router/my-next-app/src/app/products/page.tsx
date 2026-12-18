@@ -1,5 +1,6 @@
 'use client'
 
+import BackButton from "@/components/PreviousPageButton";
 import ProductCard from "@/components/ProductCard";
 import SearchBar from "@/components/SearchBar";
 import { products } from "@/data/products";
@@ -11,6 +12,7 @@ export default function Home() {
 
   return (
     <main className="p-8">
+      <BackButton />
       <h1 className="mb-6 text-3xl font-bold">
         Our Products
       </h1>

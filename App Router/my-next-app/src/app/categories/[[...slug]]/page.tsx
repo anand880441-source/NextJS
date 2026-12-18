@@ -1,3 +1,4 @@
+import BackButton from "@/components/PreviousPageButton";
 import { Suspense } from "react";
 
 type CategoryPageProps = {
@@ -19,6 +20,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
   return (
     <main className="p-8">
+      <BackButton />
       <h1>Category Explorer</h1>
 
       <p>Selected Category path:</p>
